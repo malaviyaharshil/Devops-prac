@@ -8,6 +8,7 @@ public class Calc{
         System.out.println("Enter second num :"  );
         int j = sc.nextInt();
         System.out.println("Addition of " +i +" "+j +" is "+(i+j) );
+        System.out.println("Multiplication of " +i +" "+j +" is "+(i*j) );
     }
 
 }
